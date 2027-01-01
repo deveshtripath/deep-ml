@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**14** solved · 14 problems · 0 labs · 0 math · 0 intuition
+**15** solved · 14 problems · 0 labs · 1 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -26,6 +26,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [K-Means Clustering](https://www.deep-ml.com/problems/17) | medium | 2026-12-29 | [solution](problems/0017-k-means-clustering) |
 | [Principal Component Analysis (PCA) Implementation](https://www.deep-ml.com/problems/19) | medium | 2026-12-30 | [solution](problems/0019-principal-component-analysis-pca-implementation) |
 | [Decision Tree Learning](https://www.deep-ml.com/problems/20) | hard | 2026-12-30 | [solution](problems/0020-decision-tree-learning) |
+
+## Math
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Attention as a Soft Dictionary Lookup](https://www.deep-ml.com/math-problems/133) | easy | 2027-01-01 | [solution](math/0133-attention-as-a-soft-dictionary-lookup) |
 
 ---
 
